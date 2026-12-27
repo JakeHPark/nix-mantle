@@ -52,3 +52,8 @@ the overlay alone, configure the firewall separately if needed.
 GitHub Actions checks for a new release tag and a new commit on `main` every
 30 minutes. The workflow also supports manual dispatch. To refresh both pins
 locally, run `./update.sh` with Nix, Bash, curl, and jq available.
+
+## License
+
+The flake, module, and update tooling are licensed under the [MIT License](LICENSE).
+Mantle and its dependencies are covered by their respective upstream licenses.
