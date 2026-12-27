@@ -1,0 +1,63 @@
+{
+  "nodes": {
+    "mantle-stable-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796421722,
+        "narHash": "sha256-PqNqgdsSjsA4lGO2fzWnZiijkppSJ8HoitQtP0sjpz4=",
+        "owner": "samclane",
+        "repo": "mantle",
+        "rev": "6d1d648bca567fe767a9250dee2a4d7172db5509",
+        "type": "github"
+      },
+      "original": {
+        "owner": "samclane",
+        "ref": "refs/tags/0.0.22",
+        "repo": "mantle",
+        "type": "github"
+      }
+    },
+    "mantle-unstable-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796421722,
+        "narHash": "sha256-PqNqgdsSjsA4lGO2fzWnZiijkppSJ8HoitQtP0sjpz4=",
+        "owner": "samclane",
+        "repo": "mantle",
+        "rev": "6d1d648bca567fe767a9250dee2a4d7172db5509",
+        "type": "github"
+      },
+      "original": {
+        "owner": "samclane",
+        "ref": "main",
+        "repo": "mantle",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1798352418,
+        "narHash": "sha256-HyxoX4B6qSi9OVwY6Pu7vbnonVWqjkEUvfUGelIZ3W8=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "6aa7b2cef3e53e8098d6f01a7dc8f54b350f4957",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "mantle-stable-src": "mantle-stable-src",
+        "mantle-unstable-src": "mantle-unstable-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
